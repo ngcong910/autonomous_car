@@ -1,0 +1,29 @@
+# CÁC THƯ VIỆN CẦN THIẾT
+
+flask==1.1.2
+flask-socketio==4.3.1
+eventlet
+
+imutils
+numpy
+matplotlib
+Pillow
+
+# Thư viện xử lý thời gian và socket
+python-engineio
+python-dateutil
+python-socketio
+
+# Torch và các model
+torch==1.8.0
+torchvision==0.9.0
+torchaudio==0.8.0
+torchsummary
+tqdm
+
+# Computer Vision
+opencv-python
+opencv-contrib-python
+
+# YOLOv8 (Ultralytics)
+ultralytics

@@ -1,0 +1,7 @@
+straight
+turn_right
+turn_left
+no_straight
+no_right
+no_left
+stop
